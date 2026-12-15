@@ -4,7 +4,7 @@
 # https://gitlab.archlinux.org/archlinux/packaging/packages/linux/
 
 pkgbase=linux-vivepro2
-pkgver=7.2.11.arch1
+pkgver=7.3.9.arch1
 pkgrel=1
 pkgdesc='Linux with Vive Pro 2 patches'
 url='https://github.com/santeri3700/vive-pro-2-on-linux'
@@ -44,11 +44,11 @@ validpgpkeys=(
   'AC2B29BD34A6AFDDB3F68F35E7BFC8EC95861109' # Ben Hutchings
 )
 # https://www.kernel.org/pub/linux/kernel/v6.x/sha256sums.asc
-sha256sums=('fd0fc479f983a8c05313f13e9c36330fe6651cf725396748c40d5cd93fa1e6a4' # kernel tar.xz
-  'c9d61c5e311285822151da858406a6426ba2404ab41501a7b829fbcfb383523c'           # kernel tar.sign
-  '741d473c4db335d97d9e1d9b8be9337090522550804fe6454ba336d21e580fd6'           # kernel patch.zst
-  '9b25a3f747fc59268fb03733ba92d6476573f41e2f26966efcf7ac3dec246a50'           # kernel patch.zst.sig
-  '03b30bdea16f5c3bb1cf1a1ab62c1e2e61deff4fc59538126a575c45e036726e'           # kernel config
+sha256sums=('0b4e36affa68dcfe85fee4575e1760060fbf5d47b1794d63f9509c1a5dcc34ae' # kernel tar.xz
+  '75906f82aab1d58dc393e9920891758102766c4769d1ecc68e38e1d820b0fd09'           # kernel tar.sign
+  'c9cf57a470d6a2bd2151929e0f74e78364629221f567ee61b957f12134d64b2e'           # kernel patch.zst
+  'd0de836f3fb46a59941bb767fe8d0687b8666f693e68c2de8f9de07145b4227b'           # kernel patch.zst.sig
+  'fb840cc8fc71666d5c8c65b194737d773e9b8a3667ea563ac713972c1c66205a'           # kernel config
   'ba22efa9d7e8c8bc40eedeffa8b58b775b62aac63bb238923db65c4646a4fb68'           # 0001-drm-edid-rename-VESA-block-parsing-functions-to-more-generic-name_v7.patch
   '0f72809b7f3d411c41a7eedc2b17038ba08a72e3f2c1f08cbf90899b98da44f2'           # 0002-drm-edid-prepare-for-VESA-vendor-specific-data-block-extension_v7.patch
   '570c73aa34574b4c11237cc34dfd8f669d650ee96a33d598f04ae360ba7ac3db'           # 0003-drm-edid-MSO-should-only-be-used-for-non-eDP-displays_v7.patch
